@@ -1,5 +1,5 @@
 ### Site Settings ###
-title               : Test PooPoo
+title               : Seb Radu
 short_description   : Gamedev with a dream to make cheese
 description         : Gamedev with a dream to make cheese
 baseurl             : ""                                # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
@@ -21,14 +21,14 @@ nav_exclude:                                            # The following paths ar
 
 ### Author Info ###
 author:
-  name              : Test Poo
+  name              : Seb Radu
   image             : ../../assets/images/general/me.webp
   fancy_image       : ../../assets/images/general/meta.webp
 # behance           : your_username
 # dribbble          : your_username
-  email             : unblockme25@gmail.com
+  email             : sebradu06@gmail.com
 # facebook          : your_username
-  github            : unblockme25-web
+  github            : papsicleth
 # gitlab            : your_username
 # instagram         : your_username
 # kaggle            : your_username
