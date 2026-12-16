@@ -6,7 +6,7 @@ weight: 3
 ---
 
 Hi, I'm **Seb**! 
-I'm a <a href="special">game developer</a> currently looking to join a team! I'm currently looking to join a team and become a part of an industry I love!  If you have an interesting project, let me know!
+I'm a <a href="special">game developer</a> currently looking to join a team and become a part of an industry I love!  If you have an interesting project, let me know!
 
 Feel free to email me: 
 <a href="mailto:sebradu06\@gmail.com">sebradu06@gmail.com</a>
