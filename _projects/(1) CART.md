@@ -7,7 +7,7 @@ description: A fast paced action-speedrun game where you use bombs to blast your
 
 ![header](../../assets/images/cart/header.webp)
 
-<center><h1>CART</h1></center>
+<center><h1>BLAST PROTOCOL</h1></center>
 <br>
 Blast Protocol was the game my team and I created for our final year project at Media Design School. I was our Lead Gameplay Programmer for the project. My responsibilities were creating an incredibly robust player controller (allowing the player to bomb jump, teleport, glide, slide and grapple), creating general gameplay elements, feedback systems and quest and dialogue/systems.
 
@@ -23,6 +23,5 @@ This was my first major Unity project and definitely pushed me to become fluent 
 ../../assets/images/cart/1.webp
 ../../assets/images/cart/2.webp
 ../../assets/images/cart/3.webp
-../../assets/images/cart/4.webp
 {% endcapture %}
 {% include elements/carousel.html %}
