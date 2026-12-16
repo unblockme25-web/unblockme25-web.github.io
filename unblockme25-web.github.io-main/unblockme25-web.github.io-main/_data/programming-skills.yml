@@ -1,0 +1,11 @@
+- name: C#
+  percentage: 90
+
+- name: C++
+  percentage: 85
+
+- name: GDScript
+  percentage: 80
+
+- name: HTML/CSS
+  percentage: 70
