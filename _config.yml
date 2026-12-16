@@ -1,20 +1,9 @@
 ### Site Settings ###
-title               : alexa o'brien
-short_description   : over-caffeinated developer, designer, and technical artist from Auckland, NZ
-description         : >-
-                      <br>
-                      <br>
-                      over-caffeinated <a href="special">developer</a>, <a href="special">designer</a>, and <a href="special">technical artist</a> from Auckland
-                      <br><br>
-                      working on some cool stuff in <a href="special">Godot</a>, background primarily in <a href="special">Unity & C#</a> with some <a href="special">C++</a> on the side
-                      <br><br>
-                      currently lecturing at MDS
-                      <br><br>
-                      open to any opportunities to make cool things with cool people
-                      <br><br>
-                      ⋅⋆∘✯ :transgender_flag: ✯∘⋆⋅
+title               : Test PooPoo
+short_description   : I eat dirt
+description         : I still eat dirt
 baseurl             : ""                                # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
-repository          : elinguate/elinguate/github.io     # Change to <your-username>/<your-username>.github.io (or remove it if you don't need remote projects)
+repository          : unblockme25-web/unblockme25-web/github.io     # Change to <your-username>/<your-username>.github.io (or remove it if you don't need remote projects)
 remote_theme        : 
 
 
@@ -32,25 +21,25 @@ nav_exclude:                                            # The following paths ar
 
 ### Author Info ###
 author:
-  name              : Alexa O'Brien
+  name              : Test Poo
   image             : ../../assets/images/general/me.webp
   fancy_image       : ../../assets/images/general/meta.webp
 # behance           : your_username
 # dribbble          : your_username
-  email             : elinguate.dev@gmail.com
+  email             : unblockme25@gmail.com
 # facebook          : your_username
-  github            : elinguate
+  github            : unblockme25-web
 # gitlab            : your_username
 # instagram         : your_username
 # kaggle            : your_username
-  linkedin          : smallwavesrocklargerboats
+# linkedin          : 
 # medium            : your_username
 # soundcloud        : your_username
 # spotify           : your_username
 # stackoverflow     : your_user_id
 # tumblr            : your_username.tumblr.com
 # twitch            : your_username
-  twitter           : alexawhereami
+#  twitter           : 
 # vimeo             : your_username
 # youtube           : your_channel_name
 # keybase           : your_username
@@ -69,7 +58,7 @@ collections:
 
 ### Disqus ###
 disqus:
-  shortname: elinguate                   # Your website Shortname on disqus
+  shortname:                  # Your website Shortname on disqus
 
 
 ### Analytics ###
@@ -90,7 +79,7 @@ defaults:
       path: ""
       type: "posts"
     values:
-      comments: true                                   # Set to true to enable disqus comments
+      comments: false                                   # Set to true to enable disqus comments
 
 ### Exclude from processing ###
 exclude:
