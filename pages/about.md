@@ -5,7 +5,8 @@ permalink: /about/
 weight: 3
 ---
 
-Hi, I'm **Alexa**! I'm a <a href="special">developer</a>, <a href="special">designer</a>, and <a href="special">technical artist</a> currently lecturing at Media Design School. If you have an interesting project or opportunity, I'd love to hear about how I might be able to assist~!
+Hi, I'm **Seb**! 
+I'm a <a href="special">game developer</a> currently looking to join a team! I'm currently looking to join a team and become a part of an industry I love!  If you have an interesting project, let me know!
 
 Feel free to grab a
 <a href="../assets/files/AlexaOBrien_OnePager.pdf" download>
