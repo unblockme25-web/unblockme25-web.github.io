@@ -2,14 +2,10 @@
   percentage: 90
   color:
 
-- name: Godot
-  percentage: 85
-  color:
-
-- name: Git
-  percentage: 85
-  color:
-
 - name: Unreal
-  percentage: 80
+  percentage: 75
+  color:
+
+- name: GameMaker
+  percentage: 75
   color:
