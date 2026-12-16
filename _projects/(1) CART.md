@@ -1,22 +1,22 @@
 ---
-name: CART
-tools: [godot, aseprite]
+name: Blast Protocol
+tools: [Unity]
 image: "../../assets/images/cart/square.webp"
-description: a small puzzle game all about moving carts, inspired by Zachtronics games like Spacechem and the beauty of Minecraft minecarts
+description: A fast paced action-speedrun game where you use bombs to blast your way through the city
 ---
 
 ![header](../../assets/images/cart/header.webp)
 
 <center><h1>CART</h1></center>
 <br>
-CART is a small proof-of-concept puzzle game all about moving carts. Of course, moving them won't be just as simple as drawing in the tracks. You'll need to space them, time them, merge them, split them, dupe them, and much much more.
+Blast Protocol was the game my team and I created for our final year project at Media Design School. I was our Lead Gameplay Programmer for the project. My responsibilities were creating an incredibly robust player controller (allowing the player to bomb jump, teleport, glide, slide and grapple), creating general gameplay elements, feedback systems and quest and dialogue/systems.
 
-The majority of the project was made over the course of a week as a proof-of-concept for a puzzle game grant, and I did all of the design, development, and art within Godot and Aseprite.
+This game was created over 8 months in a small group of 4 students.
 
-This was my first time using Godot to make a complete game from end-to-end, so was a great learning experience - and the puzzle space was a really interesting one to explore both conceptually and in practice through implementation!
+This was my first major Unity project and definitely pushed me to become fluent in using Unity, the learning experience was incredible and I would love to continue working in Unity! I'm incredibly happy with how the game turned out and I love to watch players compete to find new movement tech in the systems I created!
 
 <p class="text-center">
-{% include elements/button.html link="https://elinguate.itch.io/cart" text="Play it on Itch!" %}
+{% include elements/button.html link="https://party-animals-e.itch.io/blast-protocol" text="Play it on Itch!" %}
 </p>
 
 {% capture carousel_images %}
