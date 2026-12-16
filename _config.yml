@@ -1,7 +1,7 @@
 ### Site Settings ###
 title               : Test PooPoo
-short_description   : I eat dirt
-description         : I still eat dirt
+short_description   : Gamedev with a dream to make cheese
+description         : Gamedev with a dream to make cheese
 baseurl             : ""                                # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
 repository          : unblockme25-web/unblockme25-web/github.io     # Change to <your-username>/<your-username>.github.io (or remove it if you don't need remote projects)
 remote_theme        : 
