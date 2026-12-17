@@ -6,3 +6,6 @@
 
 - name: GML
   percentage: 70
+
+- name: English
+  percentage: 100
