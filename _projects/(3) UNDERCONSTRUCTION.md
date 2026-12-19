@@ -14,9 +14,3 @@ This site is still being made! I need to get screenshots of my projects and add 
 <p class="text-center">
 </p>
 
-{% capture carousel_images %}
-../../assets/images/cart/1.webp
-../../assets/images/cart/2.webp
-../../assets/images/cart/3.webp
-{% endcapture %}
-{% include elements/carousel.html %}
